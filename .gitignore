@@ -1,0 +1,12 @@
+# VS Code settings
+.vscode/
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+.venv/
+.uv-cache/
+
+# Environment and secret files
+.env
+.env.*
